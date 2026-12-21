@@ -1,0 +1,27 @@
+:root { --wall: #17373b; --ink: #f2f6f4; --card: #fbfcfa; --text: #142426; --brass: #d8ae52; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--wall); color: var(--ink); font: 1.05rem/1.6 "Trebuchet MS", Verdana, sans-serif; }
+header, main, footer { width: 100%; max-width: 56rem; margin: 0 auto; padding: 1.25rem; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; border-bottom: 2px solid var(--brass); }
+nav { display: flex; gap: 1.25rem; }
+main { flex: 1; }
+footer { font-size: .9rem; border-top: 1px solid var(--brass); }
+a { color: inherit; }
+h1, h2, .brand { font-family: Georgia, serif; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+.brand { font-size: 1.3rem; text-decoration: none; }
+.lead { font-size: 1.25rem; max-width: 40rem; }
+blockquote { margin: 3rem 0 0; padding-left: 1rem; border-left: 4px solid var(--brass); }
+input { width: 100%; padding: .75rem; font: inherit; }
+button, .button { display: inline-block; font: inherit; padding: .6rem 1rem; border: 1px solid var(--brass); background: var(--card); color: var(--text); cursor: pointer; text-decoration: none; }
+button[aria-pressed="true"], .button { background: var(--brass); }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.wall { list-style: none; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.wall a { display: flex; flex-direction: column; justify-content: flex-end; min-height: 10rem; height: 100%; padding: 1rem; background: var(--card); color: var(--text); border: 6px solid var(--brass); text-decoration: none; }
+.wall strong { font: bold 1.4rem/1.2 Georgia, serif; }
+.placard { background: var(--card); color: var(--text); padding: 1.5rem; margin: 2rem 0; }
+.placard > button { display: block; width: 100%; text-align: left; margin-bottom: .5rem; }
+.placard button:disabled { cursor: default; }
+.placard button.right { background: #bfe3c6; }
+.placard button.wrong { background: #f3c2bc; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
